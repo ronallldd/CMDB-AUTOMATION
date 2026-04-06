@@ -16,10 +16,10 @@ try:
     execution_time = end_time - start_time
 
     cookies = {
-        'AUTH-TOKEN': 'eyJhbGciOiJIUzUxMiJ9.eyJuYW1lIjoidGVzdGUiLCJjb250cm9sIjoiN2IyMjZmNzI2OTY3Njk2ZTIyM2EyMjY4NzQ3NDcwNzMzYTJmMmY2ZTYxNzYyZDY4NmY2ZDJlNjM2YzZmNzU2NDM0NjI2OTdhMmU2MzZmNmQyMjJjMjI2OTcwMjIzYTIyMzIzMDMwMmUzMTM3MzAyZTMxMzkzMjJlMzIzMDMyMjIyYzIyNjg2ZjczNzQyMjNhMjIzMjMwMzAyZTMxMzczMDJlMzEzOTMyMmUzMjMwMzIyMjdkIiwiaXNzdWVkQXQiOjE3Mjc5ODI1ODY3NjUsImxvY2FsZSI6bnVsbCwiY2xpZW50X2lkIjoiSU5URVJOQUwiLCJleHBpcmVzQXQiOjE3MjgwNjg5ODY3NjUsInVzZXJuYW1lIjoiNGJpei5sb2NhbFxccm9uYWxkLmdvcmlubyJ9.VqpDXf23R_ts4-lu-CzpTToPZOOY62iqeSz70hQ6zomei-WP1iQEocu2BE2hUQMDcdT2xJTpSqrLseRCeBYjgw'
+        'AUTH-TOKEN': 'x'
     }
 
-    url = "https://nav-hom.cloud4biz.com/4biz/pages/configurationManagement/configurationManagement.load#/ci"
+    url = "https://x.cloud4biz.com/4biz/pages/configurationManagement/configurationManagement.load#/ci"
     nome_arquivo = "CMDB/Resumidos (1).xlsx"
 
     async def preencher_campo(page, selector, valor, timeout=0000000.1):
